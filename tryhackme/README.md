@@ -3,4 +3,4 @@
 Writeups for [TryHackMe](https://tryhackme.com) rooms.
 
 
-- [Passive Reconnaissance](passive-reconnaissance.md)
+- [Passive Reconnaissance](passive-recon.md)
