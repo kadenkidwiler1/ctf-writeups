@@ -59,17 +59,6 @@ dig @1.1.1.1 tryhackme.com MX
 
 `dig` shows more detail by default, including the TTL of each record.
 
-The room also asks for the TXT record of `thmlabs.com`, which contains a flag:
-
-```bash
-dig thmlabs.com TXT
-```
-
-**My output:**
-
-```text
-TODO: paste the output, with the flag redacted
-```
 
 ## DNSDumpster
 
